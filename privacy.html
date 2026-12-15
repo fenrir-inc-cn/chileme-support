@@ -34,9 +34,9 @@
 <p>提醒通知在设备上安排，需要你允许通知；App 没有自有推送服务器。你可以选择在通知和小组件中隐藏项目名称。专注模式、通知摘要、低电量等系统状态可能影响送达，App 不能保证每次准时送达。</p>
 <h3>5. Apple 健康（可选）</h3>
 <p>只有在你主动连接并授权后，App 才会访问 Apple 健康：读取你在健康 App 中授权共享的用药清单和对应的记录，用于导入项目，并在你在健康 App 里记录后自动标记完成；为你设置了营养成分的项目，在完成时写入对应的营养摄入（例如维生素 C、钙、镁、铁、锌）。</p>
-<p>从 Apple 健康取得的数据不会用于广告、画像或出售，也不会发送给开发者。从健康导入的项目名称，以及标注为「来自健康」的完成记录，会成为 App 数据的一部分；如果你开启 iCloud 同步，它们会和其他 App 数据一起保存在你的 iCloud 私有数据库中。你可以随时在健康 App 中撤销授权；撤销后已有数据不会被自动删除。</p>
+<p>从 Apple 健康取得的数据不会用于广告、画像或出售，也不会发送给开发者。从健康导入的项目、这些项目的记录，以及标注为「来自健康」的完成记录只保存在这台设备上，即使开启 iCloud 同步也不会上传到 iCloud。你可以随时在健康 App 中撤销授权；撤销后已有数据不会被自动删除。</p>
 <h3>6. iCloud 同步（可选）</h3>
-<p>开启「iCloud 同步」后，项目（含照片）、提醒计划和记录保存在你 Apple 账户的 CloudKit 私有数据库中，只有登录同一 Apple 账户的设备可以读取，开发者无法访问。关闭同步不会删除本机或云端已有的数据；云端数据可以在系统设置的 iCloud 储存空间管理中删除。</p>
+<p>开启「iCloud 同步」后，项目（含照片）、提醒计划和记录（来自 Apple 健康的项目和记录除外）保存在你 Apple 账户的 CloudKit 私有数据库中，只有登录同一 Apple 账户的设备可以读取，开发者无法访问。关闭同步不会删除本机或云端已有的数据；云端数据可以在系统设置的 iCloud 储存空间管理中删除。</p>
 <h3>7. Apple Watch、小组件与 Siri</h3>
 <p>Apple Watch 通过配对的 iPhone 交换显示和记录所需的数据。小组件、表盘复杂功能、控制中心控件和 Siri 通过设备上的 App Group 读取今天的项目快照，用于显示和快速记录。锁屏、主屏幕和表盘上的内容可能被旁人看到，你可以开启「在通知中隐藏项目名称」。</p>
 <h3>8. 导出与删除</h3>
@@ -59,9 +59,9 @@
 <p>Reminders are scheduled on the device with your permission; there is no developer push server. You can hide item names in notifications and widgets. Focus, notification summaries, Low Power Mode and other system states can affect delivery, so on-time delivery is not guaranteed.</p>
 <h3>5. Apple Health (optional)</h3>
 <p>The app accesses Apple Health only after you connect and authorize it. It reads the medications you choose to share in the Health app and their logged doses, to import items and to mark a reminder done when you log it in Health. For items where you set a nutrient, it writes the matching dietary intake (for example vitamin C, calcium, magnesium, iron or zinc) when you complete them.</p>
-<p>Health data is never used for advertising or profiling, sold, or sent to the developer. Names of items imported from Health and entries marked "From Health" become part of the app's data; if you turn on iCloud sync they are stored with the rest of your app data in your private iCloud database. You can revoke access in the Health app at any time; existing data is not deleted automatically.</p>
+<p>Health data is never used for advertising or profiling, sold, or sent to the developer. Items imported from Health, their records, and entries marked "From Health" stay on this device only and are not uploaded to iCloud, even when iCloud sync is on. You can revoke access in the Health app at any time; existing data is not deleted automatically.</p>
 <h3>6. iCloud sync (optional)</h3>
-<p>When iCloud sync is on, items (including photos), schedules and records are stored in your Apple Account's private CloudKit database. Only devices signed in to the same Apple Account can read it; the developer cannot. Turning sync off does not delete local or existing cloud data. You can delete cloud data from iCloud storage management in system Settings.</p>
+<p>When iCloud sync is on, items (including photos), schedules and records, except items and records from Apple Health, are stored in your Apple Account's private CloudKit database. Only devices signed in to the same Apple Account can read it; the developer cannot. Turning sync off does not delete local or existing cloud data. You can delete cloud data from iCloud storage management in system Settings.</p>
 <h3>7. Apple Watch, widgets and Siri</h3>
 <p>Apple Watch exchanges the data it needs to display and log entries through the paired iPhone. Widgets, complications, the Control Center control and Siri read a snapshot of today's items from an on-device App Group to display and record quickly. Content on the Lock Screen, Home Screen or watch face may be visible to others; you can turn on Hide Item Names in Notifications.</p>
 <h3>8. Export and deletion</h3>
